@@ -1,0 +1,2 @@
+Welcome to the Fauzi wiki!
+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 
